@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+      header {
+        width: 100%;
+        padding: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        background-color: #333333;
+        gap: 30px;
+        flex-direction: column;
+        & p {
+          font-size: 15px;
+        }
+      }
+
+      main {
+        width: 100%;
+        padding: 20px;
+        display: flex;
+        align-items: start;
+        justify-content: center;
+        gap: 20px;
+        background: #f5f5f5;
+        & section {
+          max-width: 600px;
+          height: 100%;
+          background-color: #fff;
+          padding: 20px;
+          gap: 20px;
+          display: flex;
+          justify-content: center;
+          flex-direction: column;
+          border-radius: 20px;
+          & h3 {
+            font-size: 20px;
+            font-weight: 800;
+          }
+          & p {
+            font-size: 15px;
+            margin-top: 20px;
+          }
+          & h4 {
+            font-weight: 800;
+          }
+          & ul {
+            margin-top: 20px;
+            margin-right: 40px;
+          }
+        }
+      }
+      footer {
+        width: 100%;
+        padding: 30px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        background-color: #333333;
+        & span {
+          font-size: 15px;
+        }
+      }
+
+      @media screen and (max-width: 768px) {
+        main {
+          flex-direction: column;
+          align-items: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>وبلاگ من</h1>
+      <p>مطالبی درباره طراحی وب و فناوری</p>
+    </header>
+    <main>
+      <section>
+        <article>
+          <h3>پست اول</h3>
+          <p>
+            این یک متن نمونه برای پست اول وبلاگ است. هدف نمایش ساختار و چیدمان
+            صفحه میباشد.
+          </p>
+        </article>
+        <article>
+          <h3>پست دوم</h3>
+          <p>
+            در اینجا محتوای پست دوم قرار دارد با CSS میتوان فاصله بین پستها و
+            ظاهر کلی را تنظیم کرد.
+          </p>
+        </article>
+      </section>
+      <section style="max-width: 300px">
+        <article>
+          <h4>درباره نویسنده</h4>
+          <p>الناز رضایی - طراح رابط کاربری</p>
+        </article>
+        <article>
+          <h4>لینک های مفید</h4>
+          <ul>
+            <li><a href="#">طراحی رابط کاربری</a></li>
+            <li><a href="">CSS در Flexbox</a></li>
+            <li><a href="#">آموزش HTML5</a></li>
+          </ul>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <span>©۲۰۲۵ - تمامی حقوق محفوظ است.</span>
+    </footer>
+  </body>
+</html>
